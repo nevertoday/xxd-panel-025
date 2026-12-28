@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 025｜Invisible Imagery: turns a photo into a minimal Gestalt figure-ground screenprint read twice: the subject's most recognisable outline locks together with a closely related setting, object or symbol from the photo through shared edges, cut-out negative space and figure-ground reversal, so you see the subject first and the hidden image on a second look, with one clear silhouette, wide whitespace, a soft two-to-four colour Morandi pastel palette re-mixed from the photo on pale paper, flat colour with clean edges, light paper fibre, screenprint grain and slight misregistration, and a short title with a few tiny words that follow or are cut by the outline. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-025 or asks for Gestalt negative-space posters, hidden-image screenprints or Morandi-colour figure-ground illustration from a photo.",
-  "short_description": "隐形意象：一眼看到主体、第二眼发现藏在正负形里的另一层意象的莫兰迪丝网版画",
+  "short_description": "粉彩大剪影·正负形镂空·艺术展门票：一眼看到主体、第二眼发现藏在正负形里的另一层意象的莫兰迪丝网版画",
   "zh-CN": {
-    "name": "隐形意象",
+    "name": "粉彩大剪影·正负形镂空·艺术展门票",
+    "old_name": "隐形意象",
+    "open": "刮刀推过丝网沙沙作响，米白纸上落下一块哑光粉彩。外圈是大剪影，里头还咬合着另一处景。",
+    "points": [
+      {
+        "title": "和服的紫涂上了头发",
+        "text": "舞伎低头侧着脸。她和服上的深蓝紫调淡了，涂满头和脖颈。灰紫把发髻一包，留白的发簪流苏不用勾线，自己就跳了出来。",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "一笔没涂的卷毛狗",
+        "text": "少涂一块色，画面倒透气了。遛狗那张，小狗没沾墨，露着纸底。草丛和女子小腿贴出它的身形。少了这团棕毛，脚下灰绿不闷了，小狗反倒亮了出来。",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "先用低饱和粉彩平涂出主体轮廓，再用纸白镂空出原图里的景。两块形状共用一条边，纸底就成了另一层景。不用画阴影，也有两层画面。",
+    "trick_prompt": "米白纸底极简丝网版画，主体作实心剪影，内部负形镂空嵌出场景并共用边界；低饱和粉彩平涂带轻颗粒，不做渐变阴影。",
+    "when": "背景带着具体景物的照片：栅栏前的人、跨河的桥，或路灯下抬手的人。",
     "tagline": "把照片做成一张一眼看见主体、第二眼才发现藏着另一幅画面的莫兰迪丝网版画。",
     "look": "保留主体最好认的外轮廓，再从照片里找一个和它关系最紧的环境、物件或象征，让两者靠轮廓咬合、负形镂空、共用边界和图底反转合成一个图形：远看是主体，近看才发现另一层场景藏在里面。画面只有一个清晰剪影和大片留白，辅助元素极少。颜色是两到四种柔和的莫兰迪粉彩，比如雾粉、柔杏、灰绿、鼠尾草、淡陶土、奶油黄、雾蓝、灰紫，从照片里挑最有精神的颜色柔化重组，底是浅色纸。色块平整、边缘清楚，带轻微纸纤维、丝网颗粒和套色偏差，没有渐变和阴影。文字是一个短标题加少量小字，沿轮廓、负形边界排布，或被轮廓切断。",
     "traits": [

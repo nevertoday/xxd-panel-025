@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-025"
-  short_description: "隐形意象：一眼看到主体、第二眼发现藏在正负形里的另一层意象的莫兰迪丝网版画"
+  short_description: "粉彩大剪影·正负形镂空·艺术展门票：一眼看到主体、第二眼发现藏在正负形里的另一层意象的莫兰迪丝网版画"
   default_prompt: "Use $xxd-panel-025 to turn my photo into Invisible Imagery artwork."
 
 policy:
