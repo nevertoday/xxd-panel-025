@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 025｜Invisible Imagery
+# XXD Panel 025｜Pastel Silhouette · Figure-Ground Cutout · Gallery Ticket
 
 **Turns a photo into a Morandi-toned screenprint where you see the subject first and a hidden picture on a second look.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A squeegee scrapes across the screen, leaving a block of matte pastel on off-white paper. The outer shape is a big silhouette, with another scene locked inside it.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090423630320779424"><img src="./assets/examples/sample-01.jpg" alt="Kimono purple on the hair"></a><br><strong>Kimono purple on the hair</strong><br>The maiko looks down in profile. The deep blue-purple of their kimono is toned down and spread over their head and neck. Because that grey-purple wraps around the hair bun, the uninked hairpins and tassels jump straight out without any outlines.</td>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090423630320779424"><img src="./assets/examples/sample-02.jpg" alt="The uninked curly dog"></a><br><strong>The uninked curly dog</strong><br>In the dog-walking print, leaving one shape blank lets the whole piece breathe. The little dog has no ink on it at all and shows the bare paper, with the grass and the person's calves hugging its outline. Without that mass of brown fur, the grey-green underfoot stops feeling heavy, and the dog stands out bright and clear.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Fill the subject's outline flat in a low-saturation pastel, then use a figure-ground cutout so the bare paper reveals a scene from the photo. Because both shapes share one edge, the paper itself becomes a second layer. You get two pictures in one without drawing a single shadow.
+
+Copy this line:
+
+> Minimalist screen print on off-white paper. Render the subject as a solid silhouette with a figure-ground cutout inside that reveals a scene along a shared boundary. Use flat low-saturation pastel ink with light grain, and no gradients or shadows.
+
+**When to use it:** Photos with a distinct scene behind the subject: someone standing in front of a fence, a bridge over a river, or a person raising a hand under a street lamp.
+
+**Formerly:** Invisible Imagery<br>**Keywords:** Hidden image · Figure-ground reversal · Two to four Morandi colours · Screenprint · Double reading
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 025 prompt.
 
-- **What it looks like:** The subject's most recognisable outline is kept, then paired with the setting, object or symbol in the photo most closely tied to it; the two lock into a single shape through interlocking contours, cut-out negative space, shared edges and figure-ground reversal, so from afar you see the subject and up close you find the other scene hidden inside. There is one clear silhouette, wide whitespace and very few extras. The palette is two to four soft Morandi pastels, such as misty pink, soft apricot, grey-green, sage, light terracotta, cream yellow, misty blue or grey-violet, re-mixed from the photo's most spirited colours on pale paper. Colour is flat with clean edges and light paper fibre, screenprint grain and slight misregistration, with no gradients or shadows. Text is a short title and a few tiny words set along the outline or a negative edge, or cut by the contour.
-- **Keywords:** Hidden image · Figure-ground reversal · Two to four Morandi colours · Screenprint · Double reading
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

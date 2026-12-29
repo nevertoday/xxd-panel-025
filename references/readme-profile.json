@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 025｜Invisible Imagery: turns a photo into a minimal Gestalt figure-ground screenprint read twice: the subject's most recognisable outline locks together with a closely related setting, object or symbol from the photo through shared edges, cut-out negative space and figure-ground reversal, so you see the subject first and the hidden image on a second look, with one clear silhouette, wide whitespace, a soft two-to-four colour Morandi pastel palette re-mixed from the photo on pale paper, flat colour with clean edges, light paper fibre, screenprint grain and slight misregistration, and a short title with a few tiny words that follow or are cut by the outline. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-025 or asks for Gestalt negative-space posters, hidden-image screenprints or Morandi-colour figure-ground illustration from a photo.",
+  "skill_description": "XXD Panel 025｜Pastel Silhouette: turns a photo into a minimal Gestalt figure-ground screenprint read twice: the subject's most recognisable outline locks together with a closely related setting, object or symbol from the photo through shared edges, cut-out negative space and figure-ground reversal, so you see the subject first and the hidden image on a second look, with one clear silhouette, wide whitespace, a soft two-to-four colour Morandi pastel palette re-mixed from the photo on pale paper, flat colour with clean edges, light paper fibre, screenprint grain and slight misregistration, and a short title with a few tiny words that follow or are cut by the outline. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-025 or asks for Gestalt negative-space posters, hidden-image screenprints or Morandi-colour figure-ground illustration from a photo.",
   "short_description": "粉彩大剪影·正负形镂空·艺术展门票：一眼看到主体、第二眼发现藏在正负形里的另一层意象的莫兰迪丝网版画",
   "zh-CN": {
     "name": "粉彩大剪影·正负形镂空·艺术展门票",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Invisible Imagery",
+    "name": "Pastel Silhouette · Figure-Ground Cutout · Gallery Ticket",
+    "old_name": "Invisible Imagery",
+    "open": "A squeegee scrapes across the screen, leaving a block of matte pastel on off-white paper. The outer shape is a big silhouette, with another scene locked inside it.",
+    "points": [
+      {
+        "title": "Kimono purple on the hair",
+        "text": "The maiko looks down in profile. The deep blue-purple of their kimono is toned down and spread over their head and neck. Because that grey-purple wraps around the hair bun, the uninked hairpins and tassels jump straight out without any outlines.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "The uninked curly dog",
+        "text": "In the dog-walking print, leaving one shape blank lets the whole piece breathe. The little dog has no ink on it at all and shows the bare paper, with the grass and the person's calves hugging its outline. Without that mass of brown fur, the grey-green underfoot stops feeling heavy, and the dog stands out bright and clear.",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "Fill the subject's outline flat in a low-saturation pastel, then use a figure-ground cutout so the bare paper reveals a scene from the photo. Because both shapes share one edge, the paper itself becomes a second layer. You get two pictures in one without drawing a single shadow.",
+    "trick_prompt": "Minimalist screen print on off-white paper. Render the subject as a solid silhouette with a figure-ground cutout inside that reveals a scene along a shared boundary. Use flat low-saturation pastel ink with light grain, and no gradients or shadows.",
+    "when": "Photos with a distinct scene behind the subject: someone standing in front of a fence, a bridge over a river, or a person raising a hand under a street lamp.",
     "tagline": "Turns a photo into a Morandi-toned screenprint where you see the subject first and a hidden picture on a second look.",
     "look": "The subject's most recognisable outline is kept, then paired with the setting, object or symbol in the photo most closely tied to it; the two lock into a single shape through interlocking contours, cut-out negative space, shared edges and figure-ground reversal, so from afar you see the subject and up close you find the other scene hidden inside. There is one clear silhouette, wide whitespace and very few extras. The palette is two to four soft Morandi pastels, such as misty pink, soft apricot, grey-green, sage, light terracotta, cream yellow, misty blue or grey-violet, re-mixed from the photo's most spirited colours on pale paper. Colour is flat with clean edges and light paper fibre, screenprint grain and slight misregistration, with no gradients or shadows. Text is a short title and a few tiny words set along the outline or a negative edge, or cut by the contour.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "見えないイメージ",
-    "tagline": "写真を、一目で主役が見え、二度目にもう一つの絵が隠れているのに気づく、モランディ色のシルクスクリーン版画にします。",
+    "name": "パステルカラーのシルエット・白抜きの図柄・美術展チケット",
+    "old_name": "見えないイメージ",
+    "open": "スキージがシルクスクリーンをすべるさらさらとした音とともに、生成りの紙にマットなパステルカラーがのります。外側は大きなシルエットで、その内側にもう1つの風景がかみ合うように入っています。",
+    "points": [
+      {
+        "title": "髪に塗った着物の紫",
+        "text": "舞妓がうつむいて横顔を見せる1枚です。着物の濃い青紫を淡くして、頭と首筋までまるごと塗っています。グレイッシュパープルが髷全体に広がっているので、白抜きのかんざしと垂れ飾りは輪郭線を引かなくても自然と浮かび上がります。",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "塗らずに残した巻き毛の犬",
+        "text": "犬の散歩の1枚は、あえて色を1か所抜くことで画面に風通しのよさが生まれています。小さな犬にはインクをのせず、白抜きで紙の地を見せたままにしています。周りの草むらと歩く人のふくらはぎが犬の輪郭にぴたりと沿い、その形を描き出しています。茶色い毛並みを省いたぶん足元のグレイッシュグリーンが重くならず、かえって犬がぱっと際立ちます。",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "まず低彩度のパステルカラーで被写体のシルエットをベタ塗りし、その内側に元写真の風景を白抜きで収めます。2つの形が1本の境界線を共有するので、紙の地そのものがもう1層の風景に変わります。影を描かなくても、自然と2層の画面ができあがります。",
+    "trick_prompt": "生成りの紙をベースにしたミニマルなシルクスクリーン版画。被写体は塗りつぶしたシルエットにし、その内側に白抜きの図柄で風景をはめ込んで境界を共有させる。低彩度のパステルカラーでベタ塗りし、わずかな印刷の粒子を残す。グラデーションや影はつけない。",
+    "when": "背景に具体的な風景が写っている写真。柵の前の人、川にかかる橋、街灯の下で手を挙げる人などに合います。",
+    "tagline": "写真を、ひと目で被写体が見え、よく見ると隠れたもう1つの絵が見つかるモランディ風くすみカラーのシルクスクリーン版画にします。",
     "look": "主役のいちばんわかりやすい外形を残し、写真の中でそれと最も結びつきの強い環境、モノ、象徴を一つ選びます。二つを輪郭のかみ合わせ、負の形の切り抜き、共有する境界、図と地の反転で一つの図形にまとめ、遠目には主役、近づくともう一つの場面が中に隠れているとわかるようにします。はっきりしたシルエットは一つ、余白は大きく、補助の要素はごくわずかです。色はやわらかなモランディ調のパステルを二〜四色で、霧のピンク、やわらかなあんず色、グレーグリーン、セージ、淡いテラコッタ、クリームイエロー、霧のブルー、グレーがかった紫などを、写真のいちばん生気のある色から組み直し、淡い紙の上に置きます。色面は平らで縁はくっきりし、軽い紙の繊維、シルクスクリーンの粒子、わずかな版ずれがあり、グラデーションや影はありません。文字は短いタイトルと少しの小さな言葉で、輪郭や負の形の縁に沿わせたり、輪郭で切ったりします。",
     "traits": [
-      "隠れたイメージ",
-      "図と地の反転",
-      "2〜4 色のモランディ",
+      "隠し絵",
+      "図地反転",
+      "2〜4色のモランディ風のくすみカラー",
       "シルクスクリーン",
-      "二度見る楽しさ"
+      "2通りの見え方"
     ],
     "good": [
       "輪郭がはっきりして環境とつながりのある主役：猫と見つめる窓の外、鹿と森、灯台と海",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "보이지 않는 심상",
-    "tagline": "사진을 한눈에는 주인공이, 두 번째 볼 때는 숨은 다른 그림이 보이는 모란디 톤 실크스크린 판화로 만듭니다.",
+    "name": "파스텔 큰 실루엣 · 여백 오려내기 · 전시회 티켓",
+    "old_name": "보이지 않는 심상",
+    "open": "스퀴지가 실크스크린 위를 사각사각 지나가면, 미색 종이 위에 매트한 파스텔톤 색면 하나가 내려앉아요. 바깥쪽은 큰 실루엣이고, 그 안쪽에는 또 다른 풍경이 맞물려 있어요.",
+    "points": [
+      {
+        "title": "기모노 보랏빛으로 칠한 머리",
+        "text": "고개를 숙인 마이코의 옆모습 그림이에요. 원본 사진 속 기모노의 짙은 남보라색을 연하게 풀어 머리와 목까지 꽉 채워 칠했어요. 그레이 퍼플이 올림머리를 감싸니까, 칠하지 않고 비워 둔 비녀와 술 장식은 선을 긋지 않아도 저절로 도드라져요.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "붓을 한 번도 대지 않은 곱슬 강아지",
+        "text": "강아지와 산책하는 그림에서는 색을 하나 덜 칠해서 오히려 숨통이 트였어요. 강아지에는 잉크를 전혀 묻히지 않고 종이 바탕을 그대로 남겨 두었거든요. 대신 함께 걷는 사람의 종아리와 풀숲이 바짝 붙어 강아지 모습을 만들어 줘요. 원본 사진의 갈색 털 뭉치가 빠지니까 발밑 그레이 그린도 답답하지 않고, 강아지는 도리어 환하게 떠올라요.",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "먼저 저채도 파스텔 평면 채색으로 주 피사체의 실루엣을 채운 뒤, 여백 오려내기로 실루엣 안을 원본 사진 속 풍경 모양대로 비워 내 종이 바탕을 드러내요. 두 형태가 경계를 공유하니까 비워 둔 종이 바탕이 그대로 또 다른 장면이 돼요. 그림자를 그리지 않아도 화면이 두 겹으로 보이는 건 이 덕분이에요.",
+    "trick_prompt": "미색 종이 바탕의 미니멀 실크스크린 판화, 주 피사체는 속이 찬 실루엣으로 처리하고 안쪽에는 여백 오려내기로 장면을 끼워 넣어 경계 공유. 저채도 파스텔 평면 채색에 미세한 입자를 더하고, 그라데이션과 그림자는 넣지 않음.",
+    "when": "배경에 구체적인 풍경이 담긴 사진: 울타리 앞에 선 사람, 강을 가로지르는 다리, 가로등 아래에서 손을 든 사람.",
+    "tagline": "사진을 모란디 톤 실크린 판화로 만들어, 첫눈에는 피사체가 보이고 다시 보면 숨은 다른 그림이 드러납니다.",
     "look": "주인공의 가장 알아보기 쉬운 외곽선을 남기고, 사진에서 그와 가장 가깝게 이어진 환경, 사물, 상징 하나를 고릅니다. 둘을 윤곽 맞물림, 음의 형태 오려 내기, 경계 공유, 그림과 바탕 뒤집기로 하나의 도형으로 합쳐, 멀리서는 주인공이 보이고 가까이서는 그 안에 숨은 다른 장면이 보이게 합니다. 또렷한 실루엣 하나와 넓은 여백, 아주 적은 보조 요소만 있습니다. 색은 부드러운 모란디 파스텔 두세 가지에서 네 가지로, 안개 분홍, 부드러운 살구색, 회녹색, 세이지, 연한 테라코타, 크림 노랑, 안개 파랑, 회보라 등을 사진에서 가장 생기 있는 색으로부터 다시 섞어 연한 종이 위에 둡니다. 색면은 평평하고 가장자리가 깔끔하며, 가벼운 종이 섬유, 실크스크린 입자, 약간의 판 어긋남이 있고 그라데이션과 그림자는 없습니다. 글자는 짧은 제목과 작은 단어 몇 개로, 윤곽이나 음의 형태 경계를 따르거나 윤곽에 잘리게 둡니다.",
     "traits": [
-      "숨은 심상",
-      "그림과 바탕의 반전",
-      "2~4색 모란디",
+      "숨은 이미지",
+      "도지 반전",
+      "2~4색 모란디 톤",
       "실크스크린",
-      "두 번 보기"
+      "두 번 보는 그림"
     ],
     "good": [
       "윤곽이 뚜렷하고 환경과 이어진 주인공: 고양이와 그가 바라보는 창밖, 사슴과 숲, 등대와 바다",
@@ -107,14 +158,31 @@
     ]
   },
   "ar": {
-    "name": "صور خفية",
-    "tagline": "يحوّل الصورة إلى مطبوعة حريرية بألوان موراندي، ترى فيها العنصر أولاً ثم تكتشف في النظرة الثانية صورة مخبّأة.",
+    "name": "صورة ظلية باستيل · تفريغ الشكل والأرضية · تذكرة معرض فني",
+    "old_name": "صور خفية",
+    "open": "تمر المكشطة على الشاشة الحريرية بحفيف خفيف، فتستقر بقعة باستيل مطفأة على ورق عاجي. الحافة الخارجية ترسم صورة ظلية كبيرة، ويتداخل فيها مشهد آخر.",
+    "points": [
+      {
+        "title": "بنفسجي الكيمونو يغطي الشعر",
+        "text": "تحني المايكو رأسها قليلاً في لقطة جانبية. خُفّف لون الكيمونو الأزرق البنفسجي الداكن ليغطي الرأس والعنق بالكامل. ومع إحاطة البنفسجي الرمادي بكعكة الشعر، تبرز دبابيس الشعر وشراريبها المتروكة بلون الورق من تلقاء نفسها، بلا رسم أي خط.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "كلب مجعّد الفرو بلا لمسة حبر",
+        "text": "في صورة تمشية الكلب، تُرك بلا حبر فظهر بلون الورق نفسه، وتنفّست اللوحة. يرسم العشب وساقا المرأة شكل جسمه. ومن دون كتلة الفرو البني، خفّ ثقل الأخضر الرمادي عند القدمين وبرز الكلب بوضوح.",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "لوّن أولاً شكل الموضوع تلويناً مسطحاً بألوان باستيل منخفضة التشبع، ثم طبّق تفريغ الشكل والأرضية لإظهار مشهد من الصورة الأصلية بلون الورق. حين يشترك الشكلان في الحد نفسه، يتحول الورق إلى طبقة مشهد ثانية. تحصل بذلك على طبقتين بصريتين بلا أي ظل.",
+    "trick_prompt": "طباعة بسيطة بالشاشة الحريرية على ورق عاجي، الموضوع صورة ظلية مصمتة بتفريغ الشكل والأرضية، يُدمج فيه مشهد داخلي بمشاركة الحدود؛ تلوين مسطح بباستيل منخفض التشبع وحبيبات خفيفة، بلا تدرجات أو ظلال.",
+    "when": "صور تحمل خلفيتها معالم واضحة: شخص أمام سياج، أو جسر يعبر نهراً، أو شخص يرفع يده تحت عمود إنارة.",
+    "tagline": "يحوّل الصورة إلى مطبوعة بالشاشة الحريرية ذات ألوان باستيل مطفأة، ترى فيها الموضوع أولاً ثم تكتشف في النظرة الثانية مشهداً آخر مخفياً.",
     "look": "يُحتفظ بأوضح حدود العنصر، ثم يُقرن بأقرب ما يرتبط به في الصورة من مكان أو شيء أو رمز، فيلتحمان في شكل واحد عبر تعاشق الحدود والفراغ السلبي المقطوع والحواف المشتركة وانقلاب الشكل والأرضية: من بعيد ترى العنصر، ومن قريب تجد المشهد الآخر مخبّأً فيه. هناك ظل واحد واضح وفراغ واسع وعناصر مساعدة قليلة جداً. الألوان من اثنين إلى أربعة من باستيل موراندي الناعم، كالوردي الضبابي والمشمشي الناعم والرمادي المخضر والمريمي والطيني الفاتح والأصفر الكريمي والأزرق الضبابي والبنفسجي الرمادي، يُعاد مزجها من أكثر ألوان الصورة حيوية على ورق فاتح. الألوان مسطّحة بحواف نظيفة، مع ألياف ورق خفيفة وحبيبات طباعة حريرية وانزياح طباعي طفيف، بلا تدرجات ولا ظلال. النص عنوان قصير وكلمات صغيرة قليلة على امتداد الحدود أو حافة الفراغ، أو يقطعها الخط الخارجي.",
     "traits": [
-      "صورة مخبّأة",
-      "انقلاب الشكل والأرضية",
-      "من لونين إلى أربعة من موراندي",
-      "طباعة حريرية",
+      "صورة مخفية",
+      "تفريغ الشكل والأرضية",
+      "2–4 من ألوان الباستيل المطفأة",
+      "طباعة بالشاشة الحريرية",
       "قراءة مزدوجة"
     ],
     "good": [
